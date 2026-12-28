@@ -5,3 +5,8 @@
 - Record five source candidates and UI-002 design intake.
 - Verify Emil Kowalski upstream README and MIT license; adoption pending.
 - Audio transcription, source mapping, reference images and practical tests remain pending.
+
+## 2026-12-28 — ENG-001 source review
+- Record GStack, PStack and Matt Pocock skills in engineering references and agent routing.
+- Exclude AStack by maintainer decision.
+- No installations; individual skill audits and practical validation pending. PStack license and Codex compatibility unresolved.
