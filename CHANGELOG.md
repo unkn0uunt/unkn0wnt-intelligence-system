@@ -14,3 +14,5 @@
 ## 2026-12-28 — UI-004 initial adoption
 - Add independently phrased UX and motion guidance from creator resources and prior visual extraction.
 - Record source and verification constraints; full audio transcription and practical tests pending.
+
+- UI-004 follow-up: maintainer supplied all 19 topics; reconcile terminology and explicitly add solid drawing and slow in/slow out. Full narration and implementation tests remain pending.
