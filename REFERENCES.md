@@ -22,3 +22,6 @@ Verified upstream reference for UI-002: https://github.com/emilkowalski/skills (
 - https://github.com/cursor/plugins/tree/main/pstack — README inspected; license and Codex compatibility pending.
 - https://github.com/mattpocock/skills — README and MIT license inspected; Codex support documented.
 Narration supplied by maintainer; AStack excluded from adoption by maintainer decision. Popularity and productivity claims not independently validated.
+
+## UI-004 — Ken is Building
+https://kenisbuilding.com/resources — public UX principles and animation resources reviewed 2026-12-28. UIS guidance is independently phrased; no upstream skill text copied or installed. Exact video narration and full 19-item mapping remain unverified. Additional resource categories are candidates for separate review.
