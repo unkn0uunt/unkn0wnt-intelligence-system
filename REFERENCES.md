@@ -4,7 +4,7 @@ Initial batch; reel-to-recording mapping not independently confirmed. Audio tran
 
 - UI-001: Ten high-craft transitions — narration supplied; guidance documented.
 - UI-002: AI-assisted design tips — candidate intake; reference images to be supplied by maintainer.
-- UI-003: Seven premium website details — pending review.
+- UI-003: Seven premium website details — narration supplied; guidance documented.
 - UI-004: Nineteen UX/motion terms — topic list supplied by maintainer; guidance documented.
 - ENG-001: Three engineering sources reviewed; fourth excluded by maintainer.
 
@@ -31,3 +31,6 @@ Exaggeration; origin awareness; staggering; squash and stretch; rubber banding; 
 
 ## UI-001 — Ten high-craft transitions
 Maintainer supplied narration on 2026-12-28: toggle squash, hold to confirm, magnetic button, tab pill glide, skeleton handoff, button to progress, origin-aware menu, search expand, velocity tilt, liquid heart. Original reel mapping and creator attribution remain pending; do not guess. Implementation guidance is independently authored and not runtime-tested.
+
+## UI-003 — Seven premium website details
+Maintainer supplied narration: section transitions, page transitions, parallax, scroll animations, cursor interactions, media showcase, microinteractions. Creator mentions Details Vault; exact creator and reel mapping remain unverified. Pricing comparison is promotional framing, not validated evidence. UIS implementation guidance is independently authored.
