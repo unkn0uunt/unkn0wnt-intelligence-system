@@ -5,7 +5,7 @@ Initial batch; reel-to-recording mapping not independently confirmed. Audio tran
 - UI-001: Ten high-craft transitions — pending detailed review.
 - UI-002: AI-assisted design tips — candidate intake; reference images to be supplied by maintainer.
 - UI-003: Seven premium website details — pending review.
-- UI-004: Nineteen UX/motion terms — pending review.
+- UI-004: Nineteen UX/motion terms — topic list supplied by maintainer; guidance documented.
 - ENG-001: Three engineering sources reviewed; fourth excluded by maintainer.
 
 Original reel links (submitted order):
@@ -24,4 +24,7 @@ Verified upstream reference for UI-002: https://github.com/emilkowalski/skills (
 Narration supplied by maintainer; AStack excluded from adoption by maintainer decision. Popularity and productivity claims not independently validated.
 
 ## UI-004 — Ken is Building
-https://kenisbuilding.com/resources — public UX principles and animation resources reviewed 2026-12-28. UIS guidance is independently phrased; no upstream skill text copied or installed. Exact video narration and full 19-item mapping remain unverified. Additional resource categories are candidates for separate review.
+https://kenisbuilding.com/resources — public UX principles and animation resources reviewed 2026-12-28. UIS guidance is independently phrased; no upstream skill text copied or installed. Exact video narration remains unverified; the maintainer supplied the complete topic list below. Additional resource categories are candidates for separate review.
+
+### UI-004 — Maintainer-confirmed video topic list
+Exaggeration; origin awareness; staggering; squash and stretch; rubber banding; Doherty threshold; anticipation; Fitts's law; slow in, slow out; Hick's law; follow-through; arcs; Von Restorff effect; timing; interruptible motion; secondary action; solid drawing; frequency of use; peak-end rule. Slow in, slow out is one principle. This list supersedes the earlier uncertainty about topic coverage; full narration is not independently transcribed. Other UX guidance in UIS is supplemental, not attributed to this exact list.
