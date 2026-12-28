@@ -16,3 +16,7 @@
 - Record source and verification constraints; full audio transcription and practical tests pending.
 
 - UI-004 follow-up: maintainer supplied all 19 topics; reconcile terminology and explicitly add solid drawing and slow in/slow out. Full narration and implementation tests remain pending.
+
+## 2026-12-28 — UI-001 interaction catalog
+- Document ten maintainer-confirmed interaction patterns with implementation guidance, accessibility safeguards and acceptance checks.
+- Cross-reference UI-004 motion principles. No code or dependencies installed; practical validation and exact reel attribution pending.
