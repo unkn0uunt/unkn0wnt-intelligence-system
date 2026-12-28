@@ -20,3 +20,6 @@ Use anticipation to signal meaningful changes; easing and timing to communicate 
 - Secondary action: support rather than compete with primary action.
 - Solid drawing: adapt the animation principle of coherent volume, balance and perspective to UI objects; avoid inconsistent depth or geometry.
 - Frequency of use: reduce motion overhead for repeated tasks.
+
+## UI-001 — Applied motion patterns
+See INTERACTIONS.md for ten patterns and acceptance checks. Connect toggle squash and liquid heart to squash/stretch and follow-through; tab pill glide to staggered edge timing; menu and search to origin awareness; velocity tilt to bounded secondary action. Keep all motion interruptible, proportionate to frequency of use, and optional under reduced motion.
