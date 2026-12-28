@@ -23,3 +23,6 @@ Use anticipation to signal meaningful changes; easing and timing to communicate 
 
 ## UI-001 — Applied motion patterns
 See INTERACTIONS.md for ten patterns and acceptance checks. Connect toggle squash and liquid heart to squash/stretch and follow-through; tab pill glide to staggered edge timing; menu and search to origin awareness; velocity tilt to bounded secondary action. Keep all motion interruptible, proportionate to frequency of use, and optional under reduced motion.
+
+## UI-003 — Page-scale motion
+See EXPERIENCE.md for seven website craft patterns. Coordinate section and route transitions, parallax and scroll reveals with UI-004 principles; support interruption and reduced motion. Never block navigation or essential content for decorative effects.
