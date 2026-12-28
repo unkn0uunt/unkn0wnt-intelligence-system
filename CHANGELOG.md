@@ -20,3 +20,7 @@
 ## 2026-12-28 — UI-001 interaction catalog
 - Document ten maintainer-confirmed interaction patterns with implementation guidance, accessibility safeguards and acceptance checks.
 - Cross-reference UI-004 motion principles. No code or dependencies installed; practical validation and exact reel attribution pending.
+
+## 2026-12-28 — UI-003 website experience catalog
+- Document seven website craft patterns, motion links and performance safeguards.
+- All five initial source topics now have documented intake; UI-002 remains a candidate and individual implementation tests and attribution checks remain pending.
