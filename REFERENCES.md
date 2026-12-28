@@ -2,7 +2,7 @@
 
 Initial batch; reel-to-recording mapping not independently confirmed. Audio transcription pending.
 
-- UI-001: Ten high-craft transitions — pending detailed review.
+- UI-001: Ten high-craft transitions — narration supplied; guidance documented.
 - UI-002: AI-assisted design tips — candidate intake; reference images to be supplied by maintainer.
 - UI-003: Seven premium website details — pending review.
 - UI-004: Nineteen UX/motion terms — topic list supplied by maintainer; guidance documented.
@@ -28,3 +28,6 @@ https://kenisbuilding.com/resources — public UX principles and animation resou
 
 ### UI-004 — Maintainer-confirmed video topic list
 Exaggeration; origin awareness; staggering; squash and stretch; rubber banding; Doherty threshold; anticipation; Fitts's law; slow in, slow out; Hick's law; follow-through; arcs; Von Restorff effect; timing; interruptible motion; secondary action; solid drawing; frequency of use; peak-end rule. Slow in, slow out is one principle. This list supersedes the earlier uncertainty about topic coverage; full narration is not independently transcribed. Other UX guidance in UIS is supplemental, not attributed to this exact list.
+
+## UI-001 — Ten high-craft transitions
+Maintainer supplied narration on 2026-12-28: toggle squash, hold to confirm, magnetic button, tab pill glide, skeleton handoff, button to progress, origin-aware menu, search expand, velocity tilt, liquid heart. Original reel mapping and creator attribution remain pending; do not guess. Implementation guidance is independently authored and not runtime-tested.
