@@ -10,3 +10,7 @@
 - Record GStack, PStack and Matt Pocock skills in engineering references and agent routing.
 - Exclude AStack by maintainer decision.
 - No installations; individual skill audits and practical validation pending. PStack license and Codex compatibility unresolved.
+
+## 2026-12-28 — UI-004 initial adoption
+- Add independently phrased UX and motion guidance from creator resources and prior visual extraction.
+- Record source and verification constraints; full audio transcription and practical tests pending.
